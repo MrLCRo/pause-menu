@@ -1,5 +1,5 @@
 import "./App.css";
-
+import React, { useState } from "react";
 import BankIcon from "./assets/svg/bank.svg";
 import IdIcon from "./assets/svg/id.svg";
 import UserIcon from "./assets/svg/users.svg";
@@ -23,7 +23,7 @@ export default function App() {
       <div className="top-bar">
         <div className="top-item">
           <div className="icon-box">
-            <img src={UserIcon} alt="user" className="icon" />
+            <img src={UserIcon} alt="users" className="icon" />
           </div>
           <span>1/128</span>
         </div>
@@ -220,10 +220,41 @@ export default function App() {
         <div className="sidebar-right">
           <h2 className="sidebar-title">AllPlay</h2>
           <ul className="sidebar-links">
-            <li className="sidebar-link">Update Roleplay</li>
-            <li className="sidebar-link">Regulament Server</li>
-            <li className="sidebar-link">Cod Penal</li>
-            <li className="sidebar-link">Tutoriale job-uri</li>
+            <ul className="sidebar-links">
+              <li>
+                <a
+                  href="LINK_DISCORD_CAMERA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="sidebar-link"
+                >
+                  Update Roleplay
+                </a>
+              </li>
+              <li>
+                <a
+                  href="LINK_SITE_REGULAMENT"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="sidebar-link"
+                >
+                  Regulament Server
+                </a>
+              </li>
+              <li>
+                <a
+                  href="LINK_SITE_COD_PENAL"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="sidebar-link"
+                >
+                  Cod Penal
+                </a>
+              </li>
+              <li className="sidebar-link" style={{ cursor: "pointer" }}>
+                Tutoriale job-uri
+              </li>
+            </ul>
           </ul>
           {/* social buttons */}
           <div className="sidebar-socials">
