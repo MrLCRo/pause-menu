@@ -1,5 +1,6 @@
 import "./App.css";
-import React, { useState } from "react";
+import { useState } from "react";
+import JobTutorialModal from "./JobTutorialModal"; // import modalul
 import BankIcon from "./assets/svg/bank.svg";
 import IdIcon from "./assets/svg/id.svg";
 import UserIcon from "./assets/svg/users.svg";
@@ -17,6 +18,7 @@ import YoutubeLogo from "./assets/imgs/youtube.png";
 import SiteLogo from "./assets/svg/site.svg";
 
 export default function App() {
+  const [showModal, setShowModal] = useState(false);
   return (
     <div className="app">
       {/* BARA DE SUS */}
@@ -251,7 +253,11 @@ export default function App() {
                   Cod Penal
                 </a>
               </li>
-              <li className="sidebar-link" style={{ cursor: "pointer" }}>
+              <li
+                className="sidebar-link"
+                style={{ cursor: "pointer" }}
+                onClick={() => setShowModal(true)}
+              >
                 Tutoriale job-uri
               </li>
             </ul>
@@ -270,6 +276,11 @@ export default function App() {
           </div>
         </div>
       </div>
+      {/* Modalul importat */}
+      <JobTutorialModal
+        isOpen={showModal}
+        onClose={() => setShowModal(false)}
+      />
     </div>
   );
 }
