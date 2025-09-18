@@ -16,6 +16,7 @@ import SettingsImage from "./assets/imgs/settings-image.png";
 import DiscordLogo from "./assets/imgs/discord.png";
 import YoutubeLogo from "./assets/imgs/youtube.png";
 import SiteLogo from "./assets/svg/site.svg";
+import JobIcon from "./assets/svg/job.svg";
 
 export default function App() {
   const [showModal, setShowModal] = useState(false);
@@ -49,6 +50,13 @@ export default function App() {
             <img src={WalletIcon} alt="wallet" className="icon" />
           </div>
           <span>123456$</span>
+        </div>
+
+        <div className="top-item">
+          <div className="icon-box">
+            <img src={JobIcon} alt="wallet" className="icon" />
+          </div>
+          <span>Pescar</span>
         </div>
       </div>
 
