@@ -1,6 +1,6 @@
 import "./App.css";
 import { useState } from "react";
-import JobTutorialModal from "./JobTutorialModal"; // import modalul
+import JobTutorialModal from "./JobTutorialModal";
 import BankIcon from "./assets/svg/bank.svg";
 import IdIcon from "./assets/svg/id.svg";
 import UserIcon from "./assets/svg/users.svg";
@@ -17,9 +17,12 @@ import DiscordLogo from "./assets/imgs/discord.png";
 import YoutubeLogo from "./assets/imgs/youtube.png";
 import SiteLogo from "./assets/svg/site.svg";
 import JobIcon from "./assets/svg/job.svg";
+import ClockIcon from "./assets/svg/clock.svg";
+import IdModal from "./IdModal";
 
 export default function App() {
   const [showModal, setShowModal] = useState(false);
+  const [showIdModal, setShowIdModal] = useState(false);
   return (
     <div className="app">
       {/* BARA DE SUS */}
@@ -31,11 +34,22 @@ export default function App() {
           <span>1/128</span>
         </div>
 
-        <div className="top-item">
+        <div
+          className="top-item"
+          style={{ cursor: "pointer" }}
+          onClick={() => setShowIdModal(true)}
+        >
           <div className="icon-box">
             <img src={IdIcon} alt="id" className="icon" />
           </div>
           <span>ID: 1</span>
+        </div>
+
+        <div className="top-item">
+          <div className="icon-box">
+            <img src={ClockIcon} alt="bank" className="icon" />
+          </div>
+          <span>3000 ore</span>
         </div>
 
         <div className="top-item">
@@ -289,6 +303,7 @@ export default function App() {
         isOpen={showModal}
         onClose={() => setShowModal(false)}
       />
+      <IdModal isOpen={showIdModal} onClose={() => setShowIdModal(false)} />
     </div>
   );
 }

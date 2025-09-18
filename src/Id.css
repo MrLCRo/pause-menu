@@ -1,0 +1,102 @@
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  width: 80%; /* 80% din lățimea modalului */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 12px 0;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.tab-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.tab-btn.active {
+  background: #ff4d4d;
+  font-weight: bold;
+}
+
+.tab-content {
+  margin-top: 20px;
+  text-align: center;
+  color: white;
+}
+
+.ic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 70px);
+  gap: 16px;
+  justify-items: center;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.ic-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.ic-item.center {
+  grid-column: 1 / span 2;
+  grid-row: 3;
+  justify-self: center;
+}
+
+.ic-svg {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 8px;
+}
+
+.ic-two-columns {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.ic-col {
+  height: 250px;
+  flex: 1;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.ic-col:last-child {
+  overflow-y: auto;
+  max-height: 250px; /* Set this to the desired height */
+}
+
+.ic-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ic-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ic-job-icon {
+  width: 24px;
+  height: 24px;
+}
