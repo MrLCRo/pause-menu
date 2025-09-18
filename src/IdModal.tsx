@@ -35,7 +35,7 @@ const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
             Informații OOC
           </button>
         </div>
-        {/* continutul  tab */}
+        {/* continut tab */}
         <div className="tab-content">
           {activeTab === "IC" ? (
             <div className="ic-two-columns">
@@ -102,23 +102,23 @@ const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
             <div className="ic-grid">
               <div className="ic-item">
                 <img src={ClockIcon} alt="Discord" className="social-icon" />
-                <span>Ore jucate pe cont:</span>
+                <span>Ore jucate pe cont: 3000</span>
               </div>
               <div className="ic-item">
                 <img src={DangerIcon} alt="Discord" className="social-icon" />
-                <span>Ban-uri:</span>
+                <span>Ban-uri: 0</span>
               </div>
               <div className="ic-item">
                 <img src={ClockIcon} alt="Discord" className="social-icon" />
-                <span>Ore jucate pe caracter:</span>
+                <span>Ore jucate pe caracter: 3000</span>
               </div>
               <div className="ic-item">
                 <img src={DangerIcon} alt="Discord" className="social-icon" />
-                <span>Warn-uri:</span>
+                <span>Warn-uri: 0</span>
               </div>
               <div className="ic-item center">
                 <img src={IdIcon} alt="Discord" className="social-icon" />
-                <span>ID:</span>
+                <span>ID: 111</span>
               </div>
             </div>
           )}
