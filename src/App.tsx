@@ -252,7 +252,7 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="sidebar-link"
                 >
-                  Update Roleplay
+                  Shop
                 </a>
               </li>
               <li>
