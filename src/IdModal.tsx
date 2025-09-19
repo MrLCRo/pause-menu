@@ -101,6 +101,10 @@ const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
           ) : (
             <div className="ic-grid">
               <div className="ic-item">
+                <img src={IdIcon} alt="Discord" className="social-icon" />
+                <span>ID: 111</span>
+              </div>
+              <div className="ic-item">
                 <img src={ClockIcon} alt="Discord" className="social-icon" />
                 <span>Ore jucate pe cont: 3000</span>
               </div>
@@ -109,16 +113,8 @@ const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
                 <span>Ban-uri: 0</span>
               </div>
               <div className="ic-item">
-                <img src={ClockIcon} alt="Discord" className="social-icon" />
-                <span>Ore jucate pe caracter: 3000</span>
-              </div>
-              <div className="ic-item">
                 <img src={DangerIcon} alt="Discord" className="social-icon" />
                 <span>Warn-uri: 0</span>
-              </div>
-              <div className="ic-item center">
-                <img src={IdIcon} alt="Discord" className="social-icon" />
-                <span>ID: 111</span>
               </div>
             </div>
           )}

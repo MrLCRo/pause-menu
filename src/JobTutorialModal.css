@@ -22,7 +22,7 @@
   justify-content: center;
   align-items: center;
   z-index: 999;
-  padding: 20px; /* ca să nu atingă marginile pe ecrane mici */
+  padding: 20px;
   box-sizing: border-box;
 }
 
@@ -31,9 +31,9 @@
   padding: 30px;
   border-radius: 12px;
   text-align: center;
-  width: 70%; /* ocupă 70% din lățimea ecranului */
-  max-width: 1200px; /* nu depășește 1200px pe ecrane mari */
-  height: 80%; /* ocupă 80% din înălțimea ecranului */
+  width: 70%;
+  max-width: 1200px;
+  height: 70%;
   overflow-y: auto; /* scroll dacă conținutul e mai mare decât ecranul */
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
 }
@@ -55,7 +55,7 @@
 .job-tutorial-container {
   display: flex;
   gap: 20px;
-  height: 85%; /* ajustează cât vrei să ocupe interiorul modalului */
+  height: 85%;
   margin-top: 20px;
 }
 
@@ -79,7 +79,7 @@
   cursor: pointer;
   color: #fff;
   transition: all 0.2s;
-  height: 80px; /* mai mare */
+  height: 80px;
 }
 
 .job-item:hover {
@@ -92,7 +92,6 @@
   transform: translateX(3px);
 }
 
-/* Icon stânga */
 .job-left-icon {
   width: 60px;
   height: 60px;
@@ -100,14 +99,13 @@
   margin-right: 0;
 }
 
-/* Titlu + subtext centru */
 .job-text {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-start; /* mută textul spre stânga */
+  align-items: flex-start;
   flex-grow: 1;
-  margin-left: 20px; /* ajustezi cât vrei */
+  margin-left: 20px;
 }
 
 .job-title {
@@ -121,7 +119,6 @@
   margin-top: 2px;
 }
 
-/* Pin dreapta jos */
 .job-pin-icon {
   width: 30px;
   height: 30px;
