@@ -10,7 +10,7 @@ import SettingsIcon from "./assets/svg/settings.svg";
 import MapIcon from "./assets/svg/map.svg";
 import ExitIcon from "./assets/svg/exit.svg";
 import MapImage from "./assets/imgs/map-image.png";
-import ExitImage from "./assets/imgs/exit-image.jpg";
+import Rectangle from "./assets/imgs/Rectangle.png";
 import ResumeImage from "./assets/imgs/resume-image.jpg";
 import SettingsImage from "./assets/imgs/settings-image.png";
 import DiscordLogo from "./assets/imgs/discord.png";
@@ -19,10 +19,15 @@ import SiteLogo from "./assets/svg/site.svg";
 import JobIcon from "./assets/svg/job.svg";
 import ClockIcon from "./assets/svg/clock.svg";
 import IdModal from "./IdModal";
+import Vip from "./vip";
+import Tool from "./assets/svg/tool.svg";
+import CoinIcon from "./assets/svg/coin.svg";
 
 export default function App() {
   const [showModal, setShowModal] = useState(false);
   const [showIdModal, setShowIdModal] = useState(false);
+  const [showVipModal, setShowVipModal] = useState(false);
+
   return (
     <div className="app">
       {/* BARA DE SUS */}
@@ -54,13 +59,6 @@ export default function App() {
 
         <div className="top-item">
           <div className="icon-box">
-            <img src={BankIcon} alt="bank" className="icon" />
-          </div>
-          <span>123456$</span>
-        </div>
-
-        <div className="top-item">
-          <div className="icon-box">
             <img src={WalletIcon} alt="wallet" className="icon" />
           </div>
           <span>123456$</span>
@@ -71,6 +69,13 @@ export default function App() {
             <img src={JobIcon} alt="wallet" className="icon" />
           </div>
           <span>Pescar</span>
+        </div>
+
+        <div className="top-item">
+          <div className="icon-box">
+            <img src={CoinIcon} alt="wallet" className="icon" />
+          </div>
+          <span>AP: 0</span>
         </div>
       </div>
 
@@ -202,7 +207,7 @@ export default function App() {
             style={{
               position: "relative",
               overflow: "hidden",
-              backgroundImage: `url(${ExitImage})`,
+              backgroundImage: `url(${Rectangle})`,
               backgroundSize: "cover",
               backgroundPosition: "center",
               backgroundRepeat: "no-repeat",
@@ -228,10 +233,10 @@ export default function App() {
                 gap: "12px",
               }}
             >
-              <img src={ExitIcon} alt="exit" className="menu-icon" />
+              <img src={Tool} alt="exit" className="menu-icon" />
               <div className="menu-content">
-                <div className="menu-title">Iesi</div>
-                <p className="menu-sub">Inchide jocul</p>
+                <div className="menu-title">Ticket</div>
+                <p className="menu-sub">Creeaza un ticket</p>
               </div>
             </div>
           </button>
@@ -245,15 +250,12 @@ export default function App() {
           <h2 className="sidebar-title">AllPlay</h2>
           <ul className="sidebar-links">
             <ul className="sidebar-links">
-              <li>
-                <a
-                  href="LINK_DISCORD_CAMERA"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="sidebar-link"
-                >
-                  Shop
-                </a>
+              <li
+                className="sidebar-link"
+                style={{ cursor: "pointer" }}
+                onClick={() => setShowVipModal(true)}
+              >
+                Shop
               </li>
               <li>
                 <a
@@ -297,6 +299,12 @@ export default function App() {
             </a>
           </div>
         </div>
+        <div className="exit-button" onClick={() => {}}>
+          <img src={ExitIcon} alt="exit" className="menu-icon" />
+          <div className="menu-content">
+            <div className="menu-title-exit">Inchide jocul</div>
+          </div>
+        </div>
       </div>
       {/* Modalul importat */}
       <JobTutorialModal
@@ -304,6 +312,7 @@ export default function App() {
         onClose={() => setShowModal(false)}
       />
       <IdModal isOpen={showIdModal} onClose={() => setShowIdModal(false)} />
+      <Vip isOpen={showVipModal} onClose={() => setShowVipModal(false)} />
     </div>
   );
 }

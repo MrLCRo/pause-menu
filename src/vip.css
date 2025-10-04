@@ -1,0 +1,163 @@
+/* overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content.vip-modal {
+  width: 80%;
+  height: 80%;
+  background: rgba(25, 25, 25, 0.95);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+/* layout interior */
+.vip-container {
+  display: flex;
+  flex: 1;
+  height: 100%;
+}
+
+/* partea stânga */
+.vip-sidebar {
+  width: 25%;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.vip-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.vip-btn:hover,
+.vip-btn.active {
+  color: #747474;
+}
+
+/* partea dreapta */
+.vip-main {
+  flex: 1;
+  background: rgba(30, 30, 30, 0.95);
+  padding: 30px;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+
+  display: flex;
+  flex-direction: column;
+  height: 90%;
+}
+
+.vip-content h2 {
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+/* header pachet */
+.vip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* preț */
+.vip-price {
+  background: #551919;
+  color: white;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.vip-arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.arrow-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.arrow-btn:hover {
+  transform: scale(1.1);
+}
+
+.arrow-img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* zona pachet */
+.vip-package {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 8px;
+  /* flex: 1; */
+
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  height: 100%;
+}
+
+.vip-list {
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.vip-actions {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.buy-btn {
+  background: #9f0606;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #9f0606;
+}
+
+.disclaimer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #ccc;
+}

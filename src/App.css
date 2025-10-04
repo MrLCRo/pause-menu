@@ -5,7 +5,7 @@
   display: flex;
   flex-direction: column;
   /* background: linear-gradient(to right, #111, #000); */
-  background-color: white;
+  /* background-color: white; */
   color: white;
   font-family: Arial, sans-serif;
 }
@@ -59,7 +59,7 @@
   flex-direction: column;
   gap: 15px;
   padding: 20px;
-  width: 25%;
+  width: 23%;
   position: absolute;
   left: 0;
   bottom: 0;
@@ -180,4 +180,31 @@
 
 .social-icon:hover {
   transform: scale(1.1);
+}
+
+.exit-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  z-index: 9999;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.exit-button .menu-icon {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.exit-button:hover .menu-icon {
+  transform: scale(1.1);
+}
+
+.menu-title-exit {
+  font-size: 15px;
+  font-weight: bold;
+  color: red;
 }

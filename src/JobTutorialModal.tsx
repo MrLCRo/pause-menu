@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "./JobTutorialModal.css";
 import { jobs } from "./jobs";
 import type { Job } from "./jobs";
@@ -9,6 +9,22 @@ const JobTutorialModal: React.FC<{ isOpen: boolean; onClose: () => void }> = ({
   onClose,
 }) => {
   const [selectedJob, setSelectedJob] = useState<Job | null>(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        onClose();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
@@ -44,10 +60,6 @@ const JobTutorialModal: React.FC<{ isOpen: boolean; onClose: () => void }> = ({
             )}
           </div>
         </div>
-
-        <button className="close-btn" onClick={onClose}>
-          Închide
-        </button>
       </div>
     </div>
   );

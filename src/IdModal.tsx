@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "./Id.css";
 import ClockIcon from "./assets/svg/clockAlb.svg";
 import IdIcon from "./assets/svg/idAlb.svg";
@@ -14,6 +14,23 @@ interface IdModalProps {
 
 const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
   const [activeTab, setActiveTab] = useState<"IC" | "OOC">("IC");
+
+  // 🔹 Închidere cu ESC
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        onClose();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
@@ -119,9 +136,6 @@ const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
             </div>
           )}
         </div>
-        <button className="close-btn" onClick={onClose}>
-          Închide
-        </button>
       </div>
     </div>
   );
