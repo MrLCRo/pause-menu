@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from "react";
-import "./JobTutorialModal.css";
-import { jobs } from "./jobs";
-import type { Job } from "./jobs";
-import PinIcon from "./assets/job_svg/pin.svg";
+import "./job-tutorial-modal.css";
+import { jobs } from "../data/jobs";
+import type { Job } from "../data/jobs";
+import PinIcon from "../assets/job_svg/pin.svg";
 
 const JobTutorialModal: React.FC<{ isOpen: boolean; onClose: () => void }> = ({
   isOpen,
@@ -46,7 +46,6 @@ const JobTutorialModal: React.FC<{ isOpen: boolean; onClose: () => void }> = ({
                   <div className="job-title">{job.title}</div>
                   <div className="job-hours">{job.hours}</div>
                 </div>
-                {/* Pin */}
                 <img src={PinIcon} alt="pin" className="job-pin-icon" />
               </div>
             ))}

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
-import "./vip.css";
-import ArrowLeft from "./assets/imgs/arrow-left.png";
-import ArrowRight from "./assets/imgs/arrow-right.png";
+import "./Vip.css";
+import ArrowLeft from "../assets/imgs/arrow-left.png";
+import ArrowRight from "../assets/imgs/arrow-right.png";
 
 interface VipProps {
   isOpen: boolean;
@@ -156,7 +156,6 @@ export default function Vip({ isOpen, onClose }: VipProps) {
         onClick={(e) => e.stopPropagation()}
       >
         <div className="vip-container">
-          {/* STÂNGA */}
           <div className="vip-sidebar">
             <button
               className={`vip-btn ${activeTab === "vip" ? "active" : ""}`}
@@ -190,7 +189,6 @@ export default function Vip({ isOpen, onClose }: VipProps) {
             </button>
           </div>
 
-          {/* DREAPTA */}
           <div className="vip-main">{renderContent()}</div>
         </div>
       </div>

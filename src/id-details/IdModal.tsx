@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from "react";
-import "./Id.css";
-import ClockIcon from "./assets/svg/clockAlb.svg";
-import IdIcon from "./assets/svg/idAlb.svg";
-import DangerIcon from "./assets/svg/danger.svg";
-import IdCardIcon from "./assets/svg/idCard.svg";
-import BirthDayIcon from "./assets/svg/birthday.svg";
-import MuscleIcon from "./assets/svg/muscle.svg";
+import "./IdModal.css";
+import ClockIcon from "../assets/svg/clockAlb.svg";
+import IdIcon from "../assets/svg/idAlb.svg";
+import DangerIcon from "../assets/svg/danger.svg";
+import IdCardIcon from "../assets/svg/idCard.svg";
+import BirthDayIcon from "../assets/svg/birthday.svg";
+import MuscleIcon from "../assets/svg/muscle.svg";
 
 interface IdModalProps {
   isOpen: boolean;
@@ -15,7 +15,6 @@ interface IdModalProps {
 const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
   const [activeTab, setActiveTab] = useState<"IC" | "OOC">("IC");
 
-  // 🔹 Închidere cu ESC
   useEffect(() => {
     if (!isOpen) return;
 
@@ -52,7 +51,7 @@ const IdModal: React.FC<IdModalProps> = ({ isOpen, onClose }) => {
             Informații OOC
           </button>
         </div>
-        {/* continut tab */}
+
         <div className="tab-content">
           {activeTab === "IC" ? (
             <div className="ic-two-columns">

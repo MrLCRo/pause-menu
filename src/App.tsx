@@ -1,7 +1,6 @@
 import "./App.css";
 import { useState } from "react";
-import JobTutorialModal from "./JobTutorialModal";
-import BankIcon from "./assets/svg/bank.svg";
+import JobTutorialModal from "./job-page/JobTutorialModal";
 import IdIcon from "./assets/svg/id.svg";
 import UserIcon from "./assets/svg/users.svg";
 import WalletIcon from "./assets/svg/wallet.svg";
@@ -18,8 +17,8 @@ import YoutubeLogo from "./assets/imgs/youtube.png";
 import SiteLogo from "./assets/svg/site.svg";
 import JobIcon from "./assets/svg/job.svg";
 import ClockIcon from "./assets/svg/clock.svg";
-import IdModal from "./IdModal";
-import Vip from "./vip";
+import IdModal from "./id-details/IdModal";
+import Vip from "./vip/vip";
 import Tool from "./assets/svg/tool.svg";
 import CoinIcon from "./assets/svg/coin.svg";
 
@@ -30,7 +29,6 @@ export default function App() {
 
   return (
     <div className="app">
-      {/* BARA DE SUS */}
       <div className="top-bar">
         <div className="top-item">
           <div className="icon-box">
@@ -80,7 +78,6 @@ export default function App() {
       </div>
 
       <div className="content">
-        {/* LEFT SIDEBAR */}
         <div className="sidebar-left">
           <button
             className="menu-btn"
@@ -242,10 +239,8 @@ export default function App() {
           </button>
         </div>
 
-        {/* CENTRU - gol (background ar fi imaginea in realitate) */}
         <div className="center"></div>
 
-        {/* DREAPTA - SERVER RULES */}
         <div className="sidebar-right">
           <h2 className="sidebar-title">AllPlay</h2>
           <ul className="sidebar-links">
@@ -286,7 +281,6 @@ export default function App() {
               </li>
             </ul>
           </ul>
-          {/* social buttons */}
           <div className="sidebar-socials">
             <a href="LINK_DISCORD" target="_blank" rel="noopener noreferrer">
               <img src={DiscordLogo} alt="Discord" className="social-icon" />
@@ -306,7 +300,6 @@ export default function App() {
           </div>
         </div>
       </div>
-      {/* Modalul importat */}
       <JobTutorialModal
         isOpen={showModal}
         onClose={() => setShowModal(false)}

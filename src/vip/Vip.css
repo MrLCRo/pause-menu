@@ -1,4 +1,3 @@
-/* overlay */
 .modal-overlay {
   position: fixed;
   top: 0;
@@ -23,14 +22,12 @@
   overflow: hidden;
 }
 
-/* layout interior */
 .vip-container {
   display: flex;
   flex: 1;
   height: 100%;
 }
 
-/* partea stânga */
 .vip-sidebar {
   width: 25%;
   background: rgba(0, 0, 0, 0.6);
@@ -55,7 +52,6 @@
   color: #747474;
 }
 
-/* partea dreapta */
 .vip-main {
   flex: 1;
   background: rgba(30, 30, 30, 0.95);
@@ -72,7 +68,6 @@
   margin: 20px 0;
 }
 
-/* header pachet */
 .vip-header {
   display: flex;
   justify-content: space-between;
@@ -83,7 +78,6 @@
   margin-bottom: 20px;
 }
 
-/* preț */
 .vip-price {
   background: #551919;
   color: white;
@@ -115,16 +109,13 @@
   object-fit: contain;
 }
 
-/* zona pachet */
 .vip-package {
   background: rgba(0, 0, 0, 0.6);
   padding: 20px;
   border-radius: 8px;
-  /* flex: 1; */
 
   display: flex;
   flex-direction: column;
-  /* justify-content: space-between; */
   height: 100%;
 }
 
